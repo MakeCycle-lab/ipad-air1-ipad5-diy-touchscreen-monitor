@@ -29,7 +29,7 @@ Everything you need to turn an iPad Air 1 (A1474) or iPad 5 (A1822) screen into 
 
 Here's the version we have right now:
 
-- LCD adapter `ver251122` (archived snapshot `LCD-VER251122`) — looks like this:
+- LCD adapter `ver251122` — looks like this:
 
 ![LCD adapter ver251122](lcd-adapter/photos/photo-lcd-ipad-air1-a1474-ver251122-01.JPG)
 
@@ -40,7 +40,7 @@ On the board there's an SY7203 backlight driver plus a 2N7002 + AO3401 switch. T
 Mainboards that work with the LCD adapter `ver251122`:
 
 - dptoipad-lite-VER260108
-- [dptoipad-pro (HW260723-SW260813)](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
+- [dptoipad-pro](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
 
 No firmware for the LCD adapter — it's all hardware.
 
@@ -48,7 +48,7 @@ No firmware for the LCD adapter — it's all hardware.
 
 Here's the version we have right now:
 
-- Touch adapter `ver251227` (archived snapshot `TOUCH-VER251227`) — looks like this:
+- Touch adapter `ver251227` — looks like this:
 
 ![Touch adapter ver251227](touch-adapter/photos/photo-touch-ipad-air1-a1474-ver251227-01.JPG)
 
@@ -84,4 +84,4 @@ Whether the display works comes down to link negotiation between the source and 
 
 ## Versions
 
-Current archived snapshots: `LCD-VER251122` and `TOUCH-VER251227` (historical tags from before the naming switch, each covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
+Current version: `RELEASE-270102`. See [changelog](changelog/) for the full update history.
