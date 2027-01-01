@@ -7,12 +7,13 @@
 Everything you need to turn an iPad Air 1 (A1474) or iPad 5 (A1822) screen into a Retina touchscreen monitor. The two screens and touchscreens are interchangeable — the only difference between them is the home button. Here's how the folders are laid out:
 
 - `photos/` — just photos of the finished monitor.
-- `lcd-adapter/` is the stuff for making the LCD adapter board (version history is tracked with Git tags, e.g. `LCD-VER251122`). Inside you'll find:
+- `changelog/`: update history, newest first.
+- `lcd-adapter/` is the stuff for making the LCD adapter board (current hardware version `ver251122`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
   - `photos/` — real photos of the board
   - `schematic-pdf/` — schematic PDF
-- `touch-adapter/` is the stuff for making the touch adapter board (version history is tracked with Git tags, e.g. `TOUCH-VER251227`). Inside you'll find:
+- `touch-adapter/` is the stuff for making the touch adapter board (current hardware version `ver251227`). Inside you'll find:
   - `bom/` — parts list (Excel)
   - `firmware/` — firmware for the touch chip (HEX file)
   - `gerber/` — zipped Gerber files, ready to send off for PCBs
@@ -28,15 +29,15 @@ Everything you need to turn an iPad Air 1 (A1474) or iPad 5 (A1822) screen into 
 
 Here's the version we have right now:
 
-- [LCD-VER251122](lcd-adapter/) — looks like this:
+- LCD adapter `ver251122` (archived snapshot `LCD-VER251122`) — looks like this:
 
-![LCD-VER251122](lcd-adapter/photos/photo-lcd-ipad-air1-a1474-ver251122-01.JPG)
+![LCD adapter ver251122](lcd-adapter/photos/photo-lcd-ipad-air1-a1474-ver251122-01.JPG)
 
 This one takes a 40-pin FPC connector, so you hook it up to the mainboard with a 40-pin, 0.5 mm pitch, same-direction FPC cable.
 
 On the board there's an SY7203 backlight driver plus a 2N7002 + AO3401 switch. The switch feeds power to the SY7203: once the mainboard sends a high BLEN signal, the SY7203 turns on, and the PWM signal from the mainboard sets the backlight boost voltage.
 
-Mainboards that work with lcd-adapter-VER251122:
+Mainboards that work with the LCD adapter `ver251122`:
 
 - dptoipad-lite-VER260108
 - [dptoipad-pro (HW260723-SW260813)](https://github.com/MakeCycle-lab/mainboard-dptoipad-pro)
@@ -47,11 +48,11 @@ No firmware for the LCD adapter — it's all hardware.
 
 Here's the version we have right now:
 
-- [TOUCH-VER251227](touch-adapter/) — looks like this:
+- Touch adapter `ver251227` (archived snapshot `TOUCH-VER251227`) — looks like this:
 
-![TOUCH-VER251227](touch-adapter/photos/photo-touch-ipad-air1-a1474-ver251227-01.JPG)
+![Touch adapter ver251227](touch-adapter/photos/photo-touch-ipad-air1-a1474-ver251227-01.JPG)
 
-Controllers that work with touch-adapter-VER251227:
+Controllers that work with the touch adapter `ver251227`:
 
 - [touch-controller-ch554](https://github.com/MakeCycle-lab/touch-controller-ch554)
 
@@ -83,9 +84,4 @@ Whether the display works comes down to link negotiation between the source and 
 
 ## Versions
 
-Version history is tracked with Git tags. Each board series has its own tag sequence, so select a tag to download that release's full file set.
-
-| Tag | Changes |
-|---|---|
-| `LCD-VER251122` | First release of the LCD adapter board |
-| `TOUCH-VER251227` | First release of the touch adapter board |
+Current archived snapshots: `LCD-VER251122` and `TOUCH-VER251227` (historical tags from before the naming switch, each covering the full file set). Future updates use `UPDATE-yyMMdd`. See [changelog](changelog/) for the full update history.
